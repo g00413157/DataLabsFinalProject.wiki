@@ -1,6 +1,3 @@
-
-# **KitVault — User Guide**
-
 _KitVault_ is a small web application for managing your football kit collection.
 You can add kits, upload or link images, view stats, and take a jersey quiz based on questions stored in MongoDB.
 
