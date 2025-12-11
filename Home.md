@@ -57,7 +57,7 @@ The app will automatically detect whether it’s a file path or an external link
 
 Click Save to add the kit to your collection.
 
-**## Kit Details**
+**## Kit Details ##**
 
 Clicking on any kit card on the My Kits page will open its detail page.
 
@@ -71,7 +71,7 @@ Here you can:
 
 * Return to the My Kits page
 
-**## Quiz Page**
+**## Quiz Page ##**
 
 The quiz page loads 10 random multiple-choice questions from MongoDB and tests your knowledge of football kits.
 
